@@ -1,0 +1,25 @@
+<% layout ('layouts/boilerplate') %>
+<%- include("./partials/navbar") %>
+
+<div class="row">
+    <% for(let item of products){ %>
+
+
+<div class="card shadow " style="width: 18rem; margin-top: 20px;margin-left: 20px;">
+  <img src="<%=item.img%>" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title"><%=item.name%></h5>
+    <h5 class="card-title"><%=item.price %></h5>
+    <p class="card-text"><%=item.desc %> </p>
+    <a href="/products/<%=item._id%>" class="btn btn-primary">SHOW</a>
+    <a href="/products/<%=item._id%>/edit" class="btn btn-primary">EDIT</a>
+    <form action="/products/<%=item._id%>?_method=DELETE" method="POST">
+        <button type="submit">DELETE</button>
+    </form>
+    
+  </div>
+</div>
+
+        
+    <%}%>
+</div>

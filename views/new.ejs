@@ -1,0 +1,23 @@
+<% layout ('layouts/boilerplate') %>
+<%- include("./partials/navbar") %>
+<form method="POST" action="/products">
+<div class="mb-3">
+  <label for="name" class="form-label">Name</label>
+  <input type="text" class="form-control" id="name" placeholder="iphone" name="name">
+</div>
+<div class="mb-3">
+  <label for="image" class="form-label">img:</label>
+  <input type="text" class="form-control" id="image" name="img" >
+</div>
+<div class="mb-3">
+  <label for="price" class="form-label">price</label>
+  <input type="number" class="form-control" id="price" placeholder="2" name="price">
+</div>
+<div class="mb-3">
+  <label for="desc" class="form-label">Description</label>
+  <textarea class="form-control" id="desc" rows="3" name="desc"></textarea>
+</div>
+
+
+<button type="submit">SUBMIT</button>
+</form>
